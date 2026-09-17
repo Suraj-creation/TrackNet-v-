@@ -3,3 +3,5 @@ ckpts/
 __pycache__/
 utils/__pycache__/
 *.mp4
+.venv/
+prediction/
