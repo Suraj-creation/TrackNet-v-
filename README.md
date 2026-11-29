@@ -1,3 +1,23 @@
+<p align="center">
+  <img src="docs/readme/project-mark.svg" alt="TrackNetV3 · Working Copy project mark" width="112">
+</p>
+
+<h1 align="center">TrackNetV3 · Working Copy</h1>
+
+<p align="center"><strong>Study how trajectory prediction and rectification recover shuttlecock paths from video.</strong></p>
+
+This repository retains the TrackNetV3 implementation and its upstream research documentation. The pipeline predicts shuttlecock locations across video frames, then applies a trajectory rectifier where detections are missing or unreliable.
+
+## Source guide
+
+[Prediction script](predict.py) · [Training script](train.py) · [Model definitions](model.py). The original documentation below contains the checkpoint, dataset, and citation instructions.
+
+## Credits
+
+Working copy maintained by [Suraj Kumar](https://github.com/Suraj-creation). Original TrackNetV3 research, code, and citations are attributed to the [upstream authors](https://github.com/qaz812345/TrackNetV3).
+
+---
+
 # TrackNetV3: Enhancing ShuttleCock Tracking with Augmentations and Trajectory Rectification
 We present TrackNetV3, a model composed of two core modules: trajectory prediction and rectification. The trajectory prediction module leverages an estimated background as auxiliary data to locate the shuttlecock in spite of the fluctuating visual interferences. This module also incorporates mixup data augmentation to formulate complex
 scenarios to strengthen the network’s robustness. Given that a shuttlecock can occasionally be obstructed, we create repair masks by analyzing the predicted trajectory, subsequently rectifying the path via inpainting.
