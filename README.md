@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="TrackNetV3 · Working Copy project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="Shuttle trajectory reconstructed across gaps in observed positions" width="220">
 </p>
 
 <h1 align="center">TrackNetV3 · Working Copy</h1>
